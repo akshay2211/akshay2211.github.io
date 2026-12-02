@@ -3,7 +3,7 @@
 # Refreshed on a schedule so the Projects page shows live stars and a
 # "last updated" maintenance signal with zero client-side JS.
 DrawBox:
-  stars: 427
+  stars: 425
   forks: 50
   pushed_at: "2026-11-23T06:38:11Z"
 universal-context-pipeline:
