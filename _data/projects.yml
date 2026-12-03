@@ -3,9 +3,11 @@
 #
 # Fields:
 #   name        display name
-#   key         GitHub repo name — joins to _data/stats.yml (stars, last push)
-#   type        library | tool | experiment   (library/tool -> "Libraries",
-#               experiment -> "Experiments & samples")
+#   key         GitHub repo name — joins to _data/stats.yml (stars, last push).
+#               Prefix with "owner/" when the repo lives outside akshay2211
+#               (e.g. RedigitSoft/Skimbyte).
+#   type        app | library | tool | experiment   (app -> "Apps",
+#               library/tool -> "Libraries", experiment -> "Experiments & samples")
 #   featured    true to surface on the homepage
 #   lang        primary language (drives JSON-LD programmingLanguage)
 #   tags        short stack tags, rendered as the card eyebrow
@@ -15,6 +17,38 @@
 #   install     copy-pasteable install line (Gradle coord or cargo command)
 #   version     current released version (omit if unreleased)
 #   post        related blog post permalink (optional)
+#   website     product site URL (apps; optional)
+#   playstore   Google Play listing URL (apps; optional)
+#   appstore    App Store listing URL (apps; optional)
+
+- name: Foyer
+  key: Foyer
+  type: app
+  featured: true
+  lang: Kotlin
+  tags: [Kotlin, Android, On-device AI]
+  platforms: [android]
+  summary: A text-first Android launcher with screen-time budgets that pause and ask instead of blocking, and an assistant that runs entirely on-device — deterministic router first, local LLM fallback — identical in airplane mode.
+  repo: https://github.com/akshay2211/Foyer
+  version: "1.1.0"
+  website: https://foyerlauncher.com
+  playstore: https://play.google.com/store/apps/details?id=com.foyerlauncher.foyer
+  post: /blog/2026/11/25/foyer-quiet-launcher-offline-assistant/
+
+- name: Skimbyte
+  key: RedigitSoft/Skimbyte
+  type: app
+  featured: true
+  lang: Kotlin
+  tags: [Kotlin Multiplatform, Compose]
+  platforms: [android, ios, web, desktop]
+  summary: A daily, skimmable developer-news brief on Google Play and the App Store — both store builds, the desktop installers, and the web app ship from one Compose Multiplatform codebase.
+  repo: https://github.com/RedigitSoft/Skimbyte
+  version: "1.0.1"
+  website: https://skimbyte.com
+  playstore: https://play.google.com/store/apps/details?id=io.redigit.skimbyte
+  appstore: https://apps.apple.com/app/skimbyte/id6832336017
+  post: /blog/2026/12/03/skimbyte-one-codebase-two-stores/
 
 - name: DrawBox
   key: DrawBox

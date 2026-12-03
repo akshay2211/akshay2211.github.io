@@ -2,6 +2,14 @@
 # Keyed by GitHub repo name; joins to _data/projects.yml via `key`.
 # Refreshed on a schedule so the Projects page shows live stars and a
 # "last updated" maintenance signal with zero client-side JS.
+Foyer:
+  stars: 4
+  forks: 0
+  pushed_at: "2026-11-29T17:45:45Z"
+RedigitSoft/Skimbyte:
+  stars: 0
+  forks: 0
+  pushed_at: "2026-12-03T13:40:25Z"
 DrawBox:
   stars: 425
   forks: 50

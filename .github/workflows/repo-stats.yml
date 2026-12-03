@@ -36,7 +36,13 @@ jobs:
             echo "# \"last updated\" maintenance signal with zero client-side JS."
           } > _data/stats.yml
           for key in $keys; do
-            json=$(gh api "repos/${{ github.repository_owner }}/$key" 2>/dev/null || echo '{}')
+            # keys are repo names under the site owner, or owner-qualified (org/repo)
+            if [[ "$key" == */* ]]; then
+              path="repos/$key"
+            else
+              path="repos/${{ github.repository_owner }}/$key"
+            fi
+            json=$(gh api "$path" 2>/dev/null || echo '{}')
             stars=$(echo "$json" | jq -r '.stargazers_count // 0')
             forks=$(echo "$json" | jq -r '.forks_count // 0')
             pushed=$(echo "$json" | jq -r '.pushed_at // ""')
