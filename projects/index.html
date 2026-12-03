@@ -37,7 +37,8 @@ permalink: /projects/
 </section>
 
 {% assign apps = site.data.projects | where: "type", "app" %}
-{% assign libraries = site.data.projects | where_exp: "p", "p.type != 'experiment' and p.type != 'app'" %}
+{% comment %} GitHub Pages builds on Jekyll 3.x, whose where_exp can't parse "and" — chain two filters instead {% endcomment %}
+{% assign libraries = site.data.projects | where_exp: "p", "p.type != 'experiment'" | where_exp: "p", "p.type != 'app'" %}
 {% assign experiments = site.data.projects | where: "type", "experiment" %}
 
 {% comment %} ---- reusable card via include-less loop ---- {% endcomment %}
