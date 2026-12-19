@@ -3,7 +3,7 @@
 # Refreshed on a schedule so the Projects page shows live stars and a
 # "last updated" maintenance signal with zero client-side JS.
 Foyer:
-  stars: 4
+  stars: 5
   forks: 0
   pushed_at: "2026-11-29T17:45:45Z"
 RedigitSoft/Skimbyte:
